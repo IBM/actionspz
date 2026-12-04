@@ -3,8 +3,8 @@ name: New project template
 about: Request to on-board a new project to GitHub Actions for IBM Power & IBM Z and
   LinuxONE
 title: PROJECT NAME
-labels: new-project, p9, z
-assignees: pleia2, clnperez, janani66
+labels: new-project, p10, z
+assignees: pleia2, clnperez
 
 ---
 
