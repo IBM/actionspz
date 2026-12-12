@@ -13,7 +13,6 @@ jobs:
     strategy:
       matrix:
         runner: [
-          "ubuntu-24.04-ppc64le-2xlarge",
           "ubuntu-24.04-ppc64le-2xlarge-p10",
         ]
       fail-fast: false
