@@ -42,7 +42,7 @@ This can be a product from any company/organization. This question is optional, 
 
 **Please select desired hardware**
 
-- [ ] Power 9 (ppc64le)
+- [ ] Power 10 (ppc64le)
 - [ ] IBM Z / LinuxONE (s390x)
 
 <!-- Please update the labels for your selection  -->

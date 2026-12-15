@@ -1,6 +1,3 @@
-ubuntu-26.04-ppc64le
-ubuntu-24.04-ppc64le
-ubuntu-22.04-ppc64le
 ubuntu-26.04-ppc64le-p10
 ubuntu-24.04-ppc64le-p10
 ubuntu-22.04-ppc64le-p10
