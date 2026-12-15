@@ -40,7 +40,7 @@ Yes, the runners are ephemeral. For every job, a new runner is allocated and the
 ## Can I specify the IBM hardware to execute my workflow on?
 
 Yes, you can view our [supported images](./supported-images.txt) here. 
-`ubuntu-26.04-ppc64le-p10` image tag is to utilize IBM POWER10 and `ubuntu-26.04-s390x` is for IBM Z. The default (POWER9) `ubuntu-xx.xx-ppc64le` images are deprecated; only `-p10` images are supported for ppc64le.
+`ubuntu-26.04-ppc64le-p10` image tag is to utilize IBM POWER10 and `ubuntu-26.04-s390x` is for IBM Z. The previous default (POWER9) `ubuntu-xx.xx-ppc64le` images are deprecated; only `-p10` images are supported for ppc64le.
 
 ## Does this service support IBM AIX or IBM z/OS?
 
